@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Heritage Trails — India (Travel Blog)</title>
+  <meta name="description" content="Travel blog: historical temples & monuments of India — stories, likes & feedback." />
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#home">Heritage Trails 🇮🇳</a>
+      <nav id="main-nav" class="nav">
+        <a href="#home">Home</a>
+        <a href="#posts">Posts</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <input id="searchInput" placeholder="🔎 search posts..." aria-label="search posts" />
+        <button id="themeToggle" title="Toggle theme" class="responsive-btn">🌙</button>
+        <button class="mobile-menu responsive-btn" id="menuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Heritage Trails — Exploring India's historical temples & monuments ✨🏛️</h1>
+          <p class="lead">I travel and write about India's timeless temples, forts, and monuments — from the Taj to tiny village shrines. Follow along for travel notes and honest feedback from readers. 🧭</p>
+          <div class="hero-cta">
+            <a class="btn responsive-btn" href="#posts">Explore posts 🗺️</a>
+            <a class="btn btn-outline responsive-btn" href="#contact">Collaborate ✉️</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-meta">
+            <h3>Featured: Taj Mahal</h3>
+            <p>Agra — A timeless ode in white marble. 💎</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="posts" class="container posts-section">
+      <h2>All posts — historical gems 🏺</h2>
+      <div id="filters" class="filters">
+        <select id="regionFilter" title="Filter by region" class="responsive-btn">
+          <option value="all">All regions</option>
+          <option value="north">North</option>
+          <option value="south">South</option>
+          <option value="east">East</option>
+          <option value="west">West</option>
+          <option value="central">Central</option>
+        </select>
+        <button id="shuffleBtn" class="responsive-btn">Shuffle ✨</button>
+      </div>
+
+      <div id="postsGrid" class="posts-grid" aria-live="polite">
+        <!-- Posts injected by JS -->
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About the blogger 👋</h2>
+      <p>Hi — I'm Asmita, a travel writer with a soft spot for old stones and their stories. I visit each place, talk to locals, and share travel tips mixed with history and a few emojis. Want a guest post or a collaboration? Scroll to Contact. 💬✈️</p>
+      <div class="experience">
+        <h3>My Experience</h3>
+        <ul>
+          <li>Over the last decade, I’ve explored more than 150 temples and historical sites across India.</li>
+          <li>Each journey taught me something new—about architecture, culture, and the warmth of local communities.</li>
+          <li>From sleeping under the stars at Hampi to early morning prayers in Madurai, I’ve collected memories and stories that I cherish and share here.</li>
+          <li>My photography and writing aim to capture not just the places, but the lived experiences and emotions behind every stone and shrine.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact & Collaborate 🤝</h2>
+      <p>Email: <a href="mailto:asmita.26j24@kprcas.ac.in">asmita.26j24@kprcas.ac.in</a></p>
+      <p>Want to suggest a place? Fill the quick form below — or send me a postcard! 📮</p>
+      <form id="quickContact" class="contact-form">
+        <input name="name" placeholder="Your name" required />
+        <input name="email" type="email" placeholder="Email" required />
+        <textarea name="message" rows="4" placeholder="Suggest a place / say hi"></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn responsive-btn">Send ✉️</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> Heritage Trails — Travel blog • India 🇮🇳</p>
+      <div class="social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Feedback modal (hidden until used) -->
+  <div id="feedbackModal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel">
+      <button id="closeModal" class="close responsive-btn">✖</button>
+      <h3>Leave feedback 📝</h3>
+      <p id="modalPostTitle"></p>
+      <form id="feedbackForm">
+        <input name="name" placeholder="Your name" required />
+        <input name="email" placeholder="Your email" />
+        <textarea name="comment" rows="5" placeholder="What did you like? Suggestions?" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn responsive-btn">Submit ❤️</button>
+        </div>
+      </form>
+      <div id="feedbackList" class="feedback-list" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
